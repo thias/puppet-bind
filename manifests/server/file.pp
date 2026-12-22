@@ -36,7 +36,7 @@ define bind::server::file (
   $owner       = 'root',
   $group       = undef,
   $mode        = '0640',
-  $dirmode     = '0770',
+  $dirmode     = '1770',
   $source      = undef,
   $source_base = undef,
   $content     = undef,
